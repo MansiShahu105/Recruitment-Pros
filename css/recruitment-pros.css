@@ -1,0 +1,1687 @@
+/* =========================================================
+   RECRUITMENT PROS — BLUE BRAND OVERRIDES
+   Keeps the supplied template's layout, effects and motion.
+   ========================================================= */
+:root {
+  --rp-blue: #2467A5;
+  --rp-blue-dark: #174A7A;
+  --rp-blue-deep: #12345A;
+  --rp-blue-soft: #EAF3FB;
+  --rp-ink: #20364D;
+  --rp-muted: #62758A;
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  color: var(--rp-ink)
+}
+
+a {
+  transition: color .25s ease, background-color .25s ease, border-color .25s ease
+}
+
+.heading10 span.span {
+  color: var(--rp-blue) !important
+}
+
+.theme-btn16,
+.theme-btn10,
+.header-btn1,
+.mobile-button a {
+  background: var(--rp-blue) !important;
+  border-color: var(--rp-blue) !important;
+}
+
+.theme-btn16:hover,
+.theme-btn10:hover,
+.header-btn1:hover,
+.mobile-button a:hover {
+  background: var(--rp-blue-dark) !important;
+  border-color: var(--rp-blue-dark) !important;
+}
+
+.service10 .service-box:hover {
+  background-color: var(--rp-blue) !important
+}
+
+.service10 .service-box:hover h4 a,
+.service10 .service-box:hover p,
+.service10 .service-box:hover .learn {
+  color: #fff !important
+}
+
+.service10 .service-box .heading h4 a:hover,
+.service10 .service-box .heading .learn:hover,
+.case10 .case-box .hover-area h3 a:hover {
+  color: var(--rp-blue) !important
+}
+
+.work10 .work-box .step,
+.case10 .case-box .arrow,
+.contact10 .contact-from .form-area button,
+.footer10 .footer-logo-area .social-icon a:hover {
+  background: var(--rp-blue) !important;
+}
+
+.heading10 h2,
+.heading10 h1 {
+  color: var(--rp-blue-deep)
+}
+
+.hero10 .hero10-content .span,
+.hero10 .main-heading .span {
+  color: var(--rp-blue) !important
+}
+
+.hero10 .hero10-btns .theme-btn16 {
+  background: var(--rp-blue) !important
+}
+
+.hero10 .hero10-btns button:hover {
+  background: var(--rp-blue-dark) !important
+}
+
+.loading.loading10 {
+  border-color: transparent var(--rp-blue) transparent var(--rp-blue) !important
+}
+
+#loading-icon img {
+  max-width: 105px;
+  height: auto;
+  object-fit: contain
+}
+
+.site-logo img,
+.mobile-logo img,
+.logo-m img,
+.footer-logo img {
+  width: auto !important;
+  max-width: 170px !important;
+  height: 64px !important;
+  object-fit: contain !important;
+}
+
+.mobile-logo img,
+.logo-m img {
+  max-width: 145px !important;
+  height: 58px !important
+}
+
+.footer-logo img {
+  max-width: 155px !important
+}
+
+.header-area.header-area10 .header-elements {
+  min-height: 88px
+}
+
+.header-area.header-area10 .main-menu-ex ul li a:hover {
+  color: var(--rp-blue) !important
+}
+
+.header-area.header-area10 .header-btn1 {
+  color: #fff !important
+}
+
+.service10,
+.case10,
+.blog10 {
+  background-color: #F2F7FC !important
+}
+
+.service10 .service-box {
+  border: 1px solid #E2ECF6
+}
+
+.work10 .work-box .heading h4 a:hover {
+  color: var(--rp-blue) !important
+}
+
+.contact10 .contact-from {
+  border-color: #D8E6F3
+}
+
+.contact10 input:focus,
+.contact10 textarea:focus,
+.contact10 select:focus {
+  border-color: var(--rp-blue) !important;
+  box-shadow: 0 0 0 3px #2467A51A;
+}
+
+.cta8 {
+  position: relative;
+  isolation: isolate
+}
+
+.cta8:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, #12345AEF, #2467A5D9);
+  z-index: -1
+}
+
+.cta8 .heading6-w h2,
+.cta8 .heading6-w p {
+  color: #fff
+}
+
+.footer10 {
+  background-color: #102C49 !important
+}
+
+.footer10 a:hover {
+  color: #8FC4F3 !important
+}
+
+.footer10 .heading1-w p,
+.footer10 .single-footer-items p {
+  color: #D5E3F0
+}
+
+.social-note {
+  color: #D5E3F0;
+  font-size: 14px
+}
+
+.contact10 .contact-from button:hover {
+  background: var(--rp-blue-dark) !important
+}
+
+@media(max-width:767px) {
+
+  .site-logo img,
+  .mobile-logo img,
+  .logo-m img {
+    max-width: 138px !important;
+    height: 54px !important
+  }
+
+  .hero10 .main-heading h1 {
+    font-size: 38px;
+    line-height: 1.13
+  }
+}
+
+.founder-note {
+  font-size: 13px;
+  color: #D5E3F0;
+  margin-top: 8px;
+  font-weight: 600
+}
+
+
+/* Footer text visibility fix */
+.footer10 .single-footer-items h3,
+.footer10 .single-footer-items p,
+.footer10 .single-footer-items ul.menu-list li a,
+.footer10 .single-footer-items .contact-box .pera a,
+.footer10 .coppyright p {
+  color: #F4F8FC !important;
+}
+
+/* Footer hover effects */
+.footer10 .single-footer-items ul.menu-list li a:hover,
+.footer10 .single-footer-items .contact-box:hover .pera a {
+  color: #9CCBFA !important;
+}
+
+/* Footer social icons */
+.footer10 .single-footer-items .social-icon li a {
+  color: #F4F8FC !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* Copyright divider */
+.footer10 .coppyright p {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+
+/* =================================
+   ABOUT SECTION - NEW RECRUITMENT IMAGES
+================================= */
+
+.about10 .about10-images .cs_case_study_thumb {
+  background-image: url("../images/recruitment-interview.jpg") !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about10 .about10-images .cs_case_study_thumb.cs_case_study_thumb2 {
+  background-image: url("../images/resume-screening.jpg") !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about10 .about10-images .cs_case_study_thumb.cs_case_study_thumb3 {
+  background-image: url("../images/successful-hiring.jpg") !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+/* ============================================
+   RECRUITMENT PROS - ENHANCED ABOUT SECTION
+============================================ */
+
+/* Overall section */
+.about10 {
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+/* Image area positioning */
+.about10 .about10-images {
+  margin-left: 25px;
+  margin-right: 20px;
+}
+
+/* Reduce unnecessary space above images */
+.about10 .about10-images>.cs_height_118 {
+  height: 45px !important;
+}
+
+/* Image gallery layout */
+.about10 .about10-images .cs_case_study_1_list {
+  display: flex;
+  gap: 14px;
+  align-items: stretch;
+}
+
+/* Individual image cards */
+.about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active {
+  flex: 1.15;
+  height: 480px;
+  min-height: 480px;
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  transition: flex 0.45s ease, transform 0.35s ease;
+  box-shadow: 0 8px 24px rgba(18, 52, 90, 0.08);
+}
+
+/* Active image gets more space */
+.about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active.active {
+  flex: 2.1;
+}
+
+/* Image appearance */
+.about10 .about10-images .cs_case_study_thumb {
+  background-size: cover !important;
+  background-position: center !important;
+  transition: transform 0.6s ease;
+}
+
+/* Subtle image zoom on hover */
+.about10 .about10-images .cs_case_study.cs_style_1:hover .cs_case_study_thumb {
+  transform: scale(1.045);
+}
+
+/* Content area */
+.about10 .heading10 {
+  padding-left: 12px;
+}
+
+/* Small section label */
+.about10 .heading10>.span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 14px;
+  background: #EEF5FC;
+  border-radius: 6px;
+  color: #2467A5 !important;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+/* Main heading */
+.about10 .heading10 h2 {
+  color: #12345A !important;
+  font-size: 42px;
+  line-height: 1.16;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* About paragraph */
+.about10 .heading10>p {
+  color: #62758A;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+/* Statistics row */
+.about10 .heading10>.row {
+  margin-top: 20px;
+  row-gap: 14px;
+}
+
+/* Individual statistic blocks */
+.about10 .heading10 .counter-box {
+  height: 100%;
+  min-height: 112px;
+  padding: 20px 9px 15px;
+  background: #F3F8FD;
+  border: 1px solid #E3EDF7;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Statistic hover */
+.about10 .heading10 .counter-box:hover {
+  transform: translateY(-4px);
+  background: #FFFFFF;
+  border-color: #BCD5EE;
+  box-shadow: 0 10px 24px rgba(18, 52, 90, 0.08);
+}
+
+/* Statistic numbers */
+.about10 .heading10 .counter-box h3 {
+  color: #2467A5 !important;
+  font-size: 32px;
+  font-weight: 750;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Statistic descriptions */
+.about10 .heading10 .counter-box p {
+  color: #62758A;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.45;
+  padding-top: 10px;
+  margin: 0;
+}
+
+/* Partner button spacing */
+.about10 .heading10>div:last-child {
+  margin-top: 4px;
+}
+
+/* ============================================
+   TABLET RESPONSIVE
+============================================ */
+
+@media (max-width: 991px) {
+
+  .about10 .about10-images {
+    margin: 30px 0 35px;
+  }
+
+  .about10 .about10-images>.cs_height_118 {
+    height: 20px !important;
+  }
+
+  .about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active {
+    height: 390px;
+    min-height: 390px;
+  }
+
+  .about10 .heading10 {
+    padding-left: 0;
+    padding-top: 15px;
+  }
+
+  .about10 .heading10 h2 {
+    font-size: 38px;
+  }
+}
+
+/* ============================================
+   MOBILE RESPONSIVE
+============================================ */
+
+@media (max-width: 767px) {
+
+  .about10 .about10-images {
+    margin: 15px 0 25px;
+  }
+
+  .about10 .about10-images>.cs_height_118 {
+    display: none;
+  }
+
+  .about10 .about10-images .cs_case_study_1_list {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active,
+  .about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active.active {
+    flex: none;
+    width: 100%;
+    height: 220px;
+    min-height: 220px;
+  }
+
+  .about10 .heading10 {
+    padding: 10px 0 0;
+  }
+
+  .about10 .heading10 h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.4px;
+  }
+
+  .about10 .heading10>p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .about10 .heading10 .counter-box {
+    min-height: 105px;
+    padding: 16px 6px 12px;
+  }
+
+  .about10 .heading10 .counter-box h3 {
+    font-size: 27px;
+  }
+
+  .about10 .heading10 .counter-box p {
+    font-size: 11px;
+  }
+}
+
+/* Smaller phones */
+@media (max-width: 400px) {
+
+  .about10 .heading10 h2 {
+    font-size: 29px;
+  }
+
+  .about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active,
+  .about10 .about10-images .cs_case_study.cs_style_1.cs_hover_active.active {
+    height: 190px;
+    min-height: 190px;
+  }
+}
+
+
+/* ============================================
+   RECRUITMENT PROS - SERVICES SECTION
+============================================ */
+
+.recruitment-services {
+  background: #F3F8FD !important;
+  overflow: hidden;
+}
+
+.recruitment-services .heading10 h2 {
+  color: #12345A;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.recruitment-services .services-intro {
+  max-width: 650px;
+  margin: 16px auto 0;
+  color: #687D92;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Service card */
+.recruitment-services .recruitment-service-card {
+  height: 100%;
+  min-height: 285px;
+  padding: 30px 26px;
+  background: #FFFFFF;
+  border: 1px solid #E1EAF4;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Card hover */
+.recruitment-services .recruitment-service-card:hover {
+  transform: translateY(-7px);
+  background: #FFFFFF !important;
+  border-color: #BCD5EE;
+  box-shadow: 0 16px 35px rgba(18, 52, 90, 0.09);
+}
+
+/* Icon container */
+.recruitment-services .recruitment-service-card .icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 10px;
+  background: #EEF5FC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.recruitment-services .recruitment-service-card .icon img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* Card heading */
+.recruitment-services .recruitment-service-card .heading {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.recruitment-services .recruitment-service-card .heading h4 {
+  margin-bottom: 13px;
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.recruitment-services .recruitment-service-card .heading h4 a {
+  color: #12345A !important;
+}
+
+/* Card description */
+.recruitment-services .recruitment-service-card .heading p {
+  color: #687D92 !important;
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 22px;
+}
+
+/* Card link */
+.recruitment-services .recruitment-service-card .learn {
+  color: #2878D0 !important;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.recruitment-services .recruitment-service-card .learn i {
+  transition: transform 0.3s ease;
+}
+
+.recruitment-services .recruitment-service-card .learn:hover i {
+  transform: translateX(5px);
+}
+
+/* Keep cards white on hover and text readable */
+.recruitment-services .recruitment-service-card:hover h4,
+.recruitment-services .recruitment-service-card:hover h4 a,
+.recruitment-services .recruitment-service-card:hover p,
+.recruitment-services .recruitment-service-card:hover .learn {
+  color: inherit;
+}
+
+.recruitment-services .recruitment-service-card:hover h4 a {
+  color: #12345A !important;
+}
+
+.recruitment-services .recruitment-service-card:hover p {
+  color: #687D92 !important;
+}
+
+.recruitment-services .recruitment-service-card:hover .learn {
+  color: #2878D0 !important;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .recruitment-services .heading10 h2 {
+    font-size: 36px;
+  }
+
+  .recruitment-services .recruitment-service-card {
+    min-height: 270px;
+    padding: 25px 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+  .recruitment-services .heading10 h2 {
+    font-size: 30px;
+  }
+
+  .recruitment-services .services-intro {
+    font-size: 14px;
+  }
+
+  .recruitment-services .recruitment-service-card {
+    min-height: auto;
+    padding: 24px 21px;
+  }
+
+  .recruitment-services .recruitment-service-card .heading h4 {
+    font-size: 18px;
+  }
+}
+
+
+/* ============================================
+   RECRUITMENT PROS - HOW IT WORKS
+============================================ */
+
+.recruitment-work {
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.recruitment-work .heading10 h2 {
+  color: #12345A;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.recruitment-work .work-intro {
+  max-width: 650px;
+  margin: 16px auto 0;
+  color: #687D92;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Process card */
+.recruitment-work .recruitment-work-card {
+  height: 100%;
+  min-height: 0;
+  background: #FFFFFF;
+  border: 1px solid #E1EAF4;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Card hover */
+.recruitment-work .recruitment-work-card:hover {
+  transform: translateY(-7px);
+  border-color: #BCD5EE;
+  box-shadow: 0 16px 35px rgba(18, 52, 90, 0.09);
+}
+
+/* Image area */
+.recruitment-work .recruitment-work-card .image-area {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+}
+
+/* Consistent image proportions */
+.recruitment-work .recruitment-work-card .image {
+  width: 100%;
+  height: 235px;
+  overflow: hidden;
+}
+
+.recruitment-work .recruitment-work-card .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+/* Image hover */
+.recruitment-work .recruitment-work-card:hover .image img {
+  transform: scale(1.05);
+}
+
+/* Step number badge */
+.recruitment-work .recruitment-work-card .step {
+  position: absolute;
+  bottom: -1px;
+  left: 22px;
+  width: 54px;
+  height: 54px;
+  border-radius: 10px 10px 0 0;
+  background: #2878D0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recruitment-work .recruitment-work-card .step p {
+  color: #FFFFFF !important;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Card content */
+.recruitment-work .recruitment-work-card .heading {
+  padding: 28px 24px 27px;
+  min-height: 205px;
+}
+
+/* Step label */
+.recruitment-work .work-step-label {
+  display: inline-block;
+  color: #2878D0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+/* Card title */
+.recruitment-work .recruitment-work-card .heading h4 {
+  color: #12345A !important;
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Card description */
+.recruitment-work .recruitment-work-card .heading p {
+  color: #687D92 !important;
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+/* Bottom CTA */
+.recruitment-work .work-bottom-cta {
+  margin-top: 42px;
+}
+
+.recruitment-work .work-bottom-cta p {
+  color: #12345A;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ============================================
+   TABLET
+============================================ */
+
+@media (max-width: 991px) {
+
+  .recruitment-work .heading10 h2 {
+    font-size: 36px;
+  }
+
+  .recruitment-work .recruitment-work-card .image {
+    height: 220px;
+  }
+
+  .recruitment-work .recruitment-work-card .heading {
+    min-height: 210px;
+    padding: 25px 20px;
+  }
+}
+
+/* ============================================
+   MOBILE
+============================================ */
+
+@media (max-width: 575px) {
+
+  .recruitment-work .heading10 h2 {
+    font-size: 30px;
+  }
+
+  .recruitment-work .work-intro {
+    font-size: 14px;
+  }
+
+  .recruitment-work .recruitment-work-card .image {
+    height: 215px;
+  }
+
+  .recruitment-work .recruitment-work-card .heading {
+    min-height: auto;
+    padding: 25px 21px;
+  }
+
+  .recruitment-work .recruitment-work-card .heading h4 {
+    font-size: 18px;
+  }
+
+  .recruitment-work .work-bottom-cta {
+    margin-top: 30px;
+  }
+}
+
+
+/* ============================================
+   HOW IT WORKS - BLUE HOVER THEME
+============================================ */
+
+/* Keep all cards white */
+.recruitment-work .work-box,
+.recruitment-work .work-box:hover {
+  background: #FFFFFF !important;
+  border-color: #E1EAF4 !important;
+}
+
+/* Card hover */
+.recruitment-work .recruitment-work-card:hover {
+  background: #FFFFFF !important;
+  border-color: #BCD5EE !important;
+  box-shadow: 0 16px 35px rgba(18, 52, 90, 0.10) !important;
+  transform: translateY(-7px);
+}
+
+/* Heading colour */
+.recruitment-work .work-box .heading h4,
+.recruitment-work .work-box:hover .heading h4 {
+  color: #12345A !important;
+}
+
+/* Description colour */
+.recruitment-work .work-box .heading p,
+.recruitment-work .work-box:hover .heading p {
+  color: #687D92 !important;
+}
+
+/* Step labels */
+.recruitment-work .work-step-label,
+.recruitment-work .work-box:hover .work-step-label {
+  color: #2878D0 !important;
+}
+
+/* Step number badge */
+.recruitment-work .work-box .step,
+.recruitment-work .work-box:hover .step {
+  background: #2878D0 !important;
+}
+
+.recruitment-work .work-box .step p {
+  color: #FFFFFF !important;
+}
+
+/* Remove orange overlays */
+.recruitment-work .image.overlay-anim::before,
+.recruitment-work .image.overlay-anim::after {
+  background: rgba(40, 120, 208, 0.12) !important;
+}
+
+/* Bottom CTA */
+.recruitment-work .work-bottom-cta p {
+  color: #12345A !important;
+}
+
+/* Keep CTA in blue theme */
+.recruitment-work .work-bottom-cta .theme-btn16 {
+  background-color: #2878D0 !important;
+  border-color: #2878D0 !important;
+}
+
+.recruitment-work .work-bottom-cta .theme-btn16:hover {
+  background-color: #12345A !important;
+  border-color: #12345A !important;
+}
+
+
+/* =========================================
+   HOW IT WORKS - REMOVE ORANGE HOVER
+   Scoped only to the How It Works section
+========================================= */
+
+/* Keep cards white in every state */
+.recruitment-work .work-box,
+.recruitment-work .work-box:hover,
+.recruitment-work .work-box:focus,
+.recruitment-work .recruitment-work-card,
+.recruitment-work .recruitment-work-card:hover {
+  background-color: #FFFFFF !important;
+  border-color: #E1EAF4 !important;
+}
+
+/* Card hover effect */
+.recruitment-work .work-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(18, 52, 90, 0.10) !important;
+}
+
+/* Headings - navy in normal and hover states */
+.recruitment-work .heading h4,
+.recruitment-work .heading h4:hover,
+.recruitment-work .work-box:hover .heading h4,
+.recruitment-work .work-box:hover .heading h4 a,
+.recruitment-work .work-box .heading h4 a:hover {
+  color: #12345A !important;
+  background: transparent !important;
+}
+
+/* Description text */
+.recruitment-work .heading p,
+.recruitment-work .work-box:hover .heading p {
+  color: #687D92 !important;
+}
+
+/* STEP ONE / TWO / THREE labels */
+.recruitment-work .work-step-label,
+.recruitment-work .work-step-label:hover,
+.recruitment-work .work-box:hover .work-step-label {
+  color: #2878D0 !important;
+  background: transparent !important;
+}
+
+/* Number badges */
+.recruitment-work .image-area .step,
+.recruitment-work .image-area .step:hover,
+.recruitment-work .work-box:hover .image-area .step {
+  background: #2878D0 !important;
+  border-color: #2878D0 !important;
+}
+
+/* Badge numbers */
+.recruitment-work .image-area .step p,
+.recruitment-work .work-box:hover .image-area .step p {
+  color: #FFFFFF !important;
+  background: transparent !important;
+}
+
+/* Remove orange image overlays */
+.recruitment-work .image.overlay-anim::before,
+.recruitment-work .image.overlay-anim::after,
+.recruitment-work .image.overlay-anim:hover::before,
+.recruitment-work .image.overlay-anim:hover::after,
+.recruitment-work .work-box:hover .image.overlay-anim::before,
+.recruitment-work .work-box:hover .image.overlay-anim::after {
+  background: rgba(40, 120, 208, 0.14) !important;
+  background-color: rgba(40, 120, 208, 0.14) !important;
+}
+
+/* Keep the image itself unchanged */
+.recruitment-work .image.overlay-anim img {
+  transition: transform 0.4s ease;
+}
+
+/* Bottom CTA */
+.recruitment-work .work-bottom-cta p {
+  color: #12345A !important;
+}
+
+.recruitment-work .work-bottom-cta .theme-btn16 {
+  background: #2878D0 !important;
+  border-color: #2878D0 !important;
+  color: #FFFFFF !important;
+}
+
+.recruitment-work .work-bottom-cta .theme-btn16:hover {
+  background: #12345A !important;
+  border-color: #12345A !important;
+  color: #FFFFFF !important;
+}
+
+
+/* =========================================
+   HOW IT WORKS - CARD HOVER COLOR FIX
+========================================= */
+
+/* Default card appearance */
+.recruitment-work .work-box,
+.recruitment-work .recruitment-work-card {
+  background-color: #F4F6F8 !important;
+  border: 1px solid #E3E8EE !important;
+  border-radius: 14px;
+  transition: background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Hover: soft light blue, never coral-orange */
+.recruitment-work .work-box:hover,
+.recruitment-work .recruitment-work-card:hover {
+  background-color: #EAF3FC !important;
+  border-color: #C8DDF2 !important;
+  box-shadow: 0 12px 28px rgba(18, 52, 90, 0.08) !important;
+  transform: translateY(-5px);
+}
+
+/* Keep heading readable in every state */
+.recruitment-work .work-box .heading h4,
+.recruitment-work .work-box:hover .heading h4 {
+  color: #12345A !important;
+  background: transparent !important;
+}
+
+/* Keep description readable in every state */
+.recruitment-work .work-box .heading p,
+.recruitment-work .work-box:hover .heading p {
+  color: #52677D !important;
+  background: transparent !important;
+}
+
+/* Step labels */
+.recruitment-work .work-step-label,
+.recruitment-work .work-box:hover .work-step-label {
+  color: #2878D0 !important;
+  background: transparent !important;
+}
+
+/* Number badges */
+.recruitment-work .work-box .step,
+.recruitment-work .work-box:hover .step {
+  background-color: #2878D0 !important;
+  border-color: #2878D0 !important;
+}
+
+.recruitment-work .work-box .step p,
+.recruitment-work .work-box:hover .step p {
+  color: #FFFFFF !important;
+}
+
+/* Prevent orange image overlay */
+.recruitment-work .image.overlay-anim::before,
+.recruitment-work .image.overlay-anim::after,
+.recruitment-work .work-box:hover .image.overlay-anim::before,
+.recruitment-work .work-box:hover .image.overlay-anim::after {
+  background-color: rgba(40, 120, 208, 0.12) !important;
+}
+
+/* Prevent nested text containers from turning orange */
+.recruitment-work .work-box .heading,
+.recruitment-work .work-box:hover .heading {
+  background: transparent !important;
+}
+
+
+/* HERO INDUSTRY ICONS */
+.hero10-icons-area .single-box .icon {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 10px;
+  background: #EAF3FB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero10-icons-area .single-box .icon i {
+  font-size: 23px;
+  color: #2467A5;
+}
+
+.hero10-icons-area .single-box .heading h5 {
+  color: #12345A;
+  font-weight: 700;
+}
+
+.hero10-icons-area .single-box .heading p {
+  color: #62758A;
+}
+
+
+/* ============================================
+   RECRUITMENT PROS - ENHANCED HERO SECTION
+============================================ */
+
+/* Hero dimensions */
+.hero10-sliders .hero10-single {
+  min-height: 720px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Hero background with blue overlay */
+.hero10-sliders .hero10-single::after,
+.hero10-sliders .hero10-single.slick-current.slick-active::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(90deg,
+      rgba(10, 35, 62, 0.88) 0%,
+      rgba(18, 52, 90, 0.72) 48%,
+      rgba(18, 52, 90, 0.28) 100%),
+    url("../images/hero-image1.jpg");
+  background-position: 65% center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: scale(1);
+  transition: transform 7s ease;
+  z-index: -1;
+}
+
+/* Subtle background zoom */
+.hero10-sliders .hero10-single.slick-current.slick-active::after {
+  transform: scale(1.06);
+}
+
+/* Hero content positioning */
+.hero10-sliders .hero10-single .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero10-sliders .hero10-single .main-heading {
+  padding-top: 30px !important;
+  max-width: 680px;
+}
+
+/* Small label */
+.hero10-sliders .hero10-single .main-heading span.span {
+  display: inline-flex;
+  align-items: center;
+  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 5px;
+  padding: 11px 16px 11px 40px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  margin-bottom: 22px;
+}
+
+/* Label icon */
+.hero10-sliders .hero10-single .main-heading span.span img {
+  filter: brightness(0) invert(1);
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Main heading */
+.hero10-sliders .hero10-single .main-heading h1 {
+  color: #FFFFFF !important;
+  font-size: 60px;
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -1.4px;
+  max-width: 650px;
+  margin-bottom: 0;
+}
+
+/* Supporting paragraph */
+.hero10-sliders .hero10-single .main-heading p {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  max-width: 570px;
+  margin-bottom: 0;
+}
+
+/* CTA button */
+.hero10-sliders .hero10-single .theme-btn16 {
+  background: #2878D0 !important;
+  border: 1px solid #2878D0 !important;
+  color: #FFFFFF !important;
+}
+
+.hero10-sliders .hero10-single .theme-btn16:hover {
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: #12345A !important;
+}
+
+/* Faster entrance animation */
+.hero10-sliders .hero10-single .main-heading span.span,
+.hero10-sliders .hero10-single .main-heading h1,
+.hero10-sliders .hero10-single .main-heading p,
+.hero10-sliders .hero10-single .main-heading .button {
+  transition: opacity 0.7s ease, transform 0.7s ease !important;
+}
+
+/* Initial animation state */
+.hero10-sliders .hero10-single .main-heading span.span,
+.hero10-sliders .hero10-single .main-heading h1 {
+  transform: translateY(22px);
+  opacity: 0;
+}
+
+.hero10-sliders .hero10-single .main-heading p,
+.hero10-sliders .hero10-single .main-heading .button {
+  transform: translateY(22px);
+  opacity: 0;
+}
+
+/* Active slide animation state */
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading span.span,
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading h1,
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading p,
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading .button {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Stagger the content slightly */
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading h1 {
+  transition-delay: 0.12s !important;
+}
+
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading p {
+  transition-delay: 0.22s !important;
+}
+
+.hero10-sliders .hero10-single.slick-current.slick-active .main-heading .button {
+  transition-delay: 0.32s !important;
+}
+
+/* Remove slider arrows */
+.hero10-btns {
+  display: none !important;
+}
+
+/* ============================================
+   HERO INDUSTRY HIGHLIGHTS
+============================================ */
+
+.hero10-icons-area {
+  margin-top: -55px;
+  position: relative;
+  z-index: 5;
+}
+
+.hero10-icons-area .hero10-icon-boxs .single-box {
+  min-height: 120px;
+  padding: 24px 20px;
+  background: #FFFFFF;
+  border: 1px solid #E4EDF6;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(18, 52, 90, 0.09);
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.hero10-icons-area .hero10-icon-boxs .single-box:hover {
+  transform: translateY(-6px);
+  border-color: #BCD5EE;
+  box-shadow: 0 16px 35px rgba(18, 52, 90, 0.12);
+}
+
+/* Icon background */
+.hero10-icons-area .single-box .icon {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  border-radius: 12px;
+  background: #EAF3FB !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icon colour */
+.hero10-icons-area .single-box .icon i {
+  color: #2467A5 !important;
+  font-size: 23px;
+}
+
+/* Highlight headings */
+.hero10-icons-area .single-box .heading {
+  padding-left: 15px;
+}
+
+.hero10-icons-area .single-box .heading h5 {
+  color: #12345A !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+/* Highlight descriptions */
+.hero10-icons-area .single-box .heading p {
+  color: #687D92 !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  padding-top: 6px;
+  margin-bottom: 0;
+}
+
+/* ============================================
+   TABLET RESPONSIVE
+============================================ */
+
+@media (max-width: 991px) {
+
+  .hero10-sliders .hero10-single {
+    min-height: 650px;
+  }
+
+  .hero10-sliders .hero10-single .main-heading h1 {
+    font-size: 48px;
+    line-height: 1.15;
+  }
+
+  .hero10-icons-area {
+    margin-top: -35px;
+  }
+
+  .hero10-icons-area .hero10-icon-boxs .single-box {
+    padding: 20px 14px;
+  }
+}
+
+/* ============================================
+   MOBILE RESPONSIVE
+============================================ */
+
+@media (max-width: 767px) {
+
+  .hero10-sliders .hero10-single {
+    min-height: 620px;
+    padding: 70px 0 100px;
+  }
+
+  .hero10-sliders .hero10-single .main-heading {
+    padding-top: 0 !important;
+  }
+
+  .hero10-sliders .hero10-single .main-heading span.span {
+    font-size: 11px;
+    padding: 9px 12px 9px 34px;
+    letter-spacing: 0.5px;
+  }
+
+  .hero10-sliders .hero10-single .main-heading span.span img {
+    left: 10px;
+  }
+
+  .hero10-sliders .hero10-single .main-heading h1 {
+    font-size: 39px;
+    line-height: 1.16;
+    letter-spacing: -0.7px;
+  }
+
+  .hero10-sliders .hero10-single .main-heading p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .hero10-icons-area {
+    margin-top: 25px;
+  }
+
+  .hero10-icons-area .hero10-icon-boxs .single-box {
+    margin-top: 14px;
+    min-height: 100px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+
+  .hero10-sliders .hero10-single .main-heading h1 {
+    font-size: 34px;
+  }
+}
+
+
+/* =====================================
+   PARTNER WITH US - CONTACT SECTION
+===================================== */
+
+.rp-partner-contact {
+  background: #F3F8FD !important;
+  padding: 100px 0;
+}
+
+.rp-partner-contact .heading10 h2 {
+  color: #12345A;
+}
+
+.rp-contact-intro {
+  color: #687D92;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.rp-enquiry-card {
+  background: #FFFFFF;
+  padding: 38px;
+  border-radius: 16px;
+  border: 1px solid #E1EAF4;
+  box-shadow: 0 12px 35px rgba(18, 52, 90, 0.06);
+  height: 100%;
+}
+
+.rp-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.rp-form-icon {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #EAF3FB;
+  color: #2878D0;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.rp-form-heading h3 {
+  color: #12345A;
+  font-size: 24px;
+  margin: 0 0 6px;
+}
+
+.rp-form-heading p {
+  color: #687D92;
+  margin: 0;
+  font-size: 14px;
+}
+
+.rp-form-field {
+  margin-bottom: 20px;
+}
+
+.rp-form-field label {
+  display: block;
+  color: #20364D;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.rp-form-field input,
+.rp-form-field select,
+.rp-form-field textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 15px;
+  border: 1px solid #DCE6F0;
+  border-radius: 8px;
+  background: #FAFCFE;
+  color: #20364D;
+  font-size: 14px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.rp-form-field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.rp-form-field input:focus,
+.rp-form-field select:focus,
+.rp-form-field textarea:focus {
+  border-color: #2878D0;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(40, 120, 208, 0.10);
+}
+
+.rp-form-field input::placeholder,
+.rp-form-field textarea::placeholder {
+  color: #9AA9B8;
+}
+
+.rp-submit-area {
+  margin-top: 5px;
+}
+
+.rp-submit-area .theme-btn16 {
+  border: none;
+  cursor: pointer;
+}
+
+.rp-submit-area p {
+  color: #8190A0;
+  font-size: 12px;
+  margin-top: 13px;
+}
+
+/* Contact information panel */
+
+.rp-contact-info {
+  height: 100%;
+  padding: 35px;
+  background: #FFFFFF;
+  border: 1px solid #E1EAF4;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(18, 52, 90, 0.06);
+}
+
+.rp-contact-info-heading>span {
+  display: inline-block;
+  color: #2878D0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.rp-contact-info-heading h3 {
+  color: #12345A;
+  font-size: 27px;
+  line-height: 1.35;
+  margin-bottom: 14px;
+}
+
+.rp-contact-info-heading p {
+  color: #687D92;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.rp-contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 21px;
+}
+
+.rp-contact-detail>span {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #EAF3FB;
+  color: #2878D0;
+  border-radius: 50%;
+  font-size: 17px;
+}
+
+.rp-contact-detail h5 {
+  color: #12345A;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+
+.rp-contact-detail a,
+.rp-contact-detail p {
+  color: #687D92;
+  font-size: 14px;
+  margin: 0;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.rp-contact-detail a:hover {
+  color: #2878D0;
+}
+
+.rp-contact-map {
+  height: 220px;
+  margin-top: 28px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.rp-contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 991px) {
+  .rp-enquiry-card {
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 575px) {
+  .rp-partner-contact {
+    padding: 65px 0;
+  }
+
+  .rp-enquiry-card,
+  .rp-contact-info {
+    padding: 23px 18px;
+  }
+
+  .rp-form-heading h3 {
+    font-size: 21px;
+  }
+
+  .rp-contact-info-heading h3 {
+    font-size: 23px;
+  }
+
+  .rp-form-field {
+    margin-bottom: 16px;
+  }
+
+  .rp-contact-map {
+    height: 190px;
+  }
+}
