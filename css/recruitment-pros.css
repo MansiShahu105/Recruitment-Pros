@@ -1685,3 +1685,334 @@ a {
     height: 190px;
   }
 }
+
+
+/* ==========================================
+   RECRUITMENT PROS - INDUSTRIES SECTION
+========================================== */
+
+.industries10 {
+  position: relative;
+  background: #F3F8FD;
+  overflow: hidden;
+}
+
+/* LEFT CONTENT */
+
+.industries10 .industries-heading {
+  padding-right: 25px;
+}
+
+.industries10 .industries-heading .span {
+  color: #2467A5;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.industries10 .industries-heading h2 {
+  color: #12345A;
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+.industries10 .industries-heading p {
+  color: #62758A;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+/* INDUSTRY GRID */
+
+.industries10 .industries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+/* INDUSTRY CARDS */
+
+.industries10 .industry-card {
+  position: relative;
+  min-height: 145px;
+  padding: 23px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  text-align: center;
+
+  background: #FFFFFF;
+  border: 1px solid #E2EBF4;
+  border-radius: 13px;
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease,
+    border-color .3s ease;
+
+  overflow: hidden;
+}
+
+/* ICON */
+
+.industries10 .industry-card i {
+  color: #2467A5;
+  font-size: 29px;
+  line-height: 1;
+  transition: transform .3s ease, color .3s ease;
+}
+
+/* CARD HEADING */
+
+.industries10 .industry-card h4 {
+  color: #20364D !important;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0;
+  transition: color .3s ease;
+}
+
+/* HOVER EFFECT */
+
+.industries10 .industry-card:hover {
+  background: #FFFFFF !important;
+  border-color: #BBD4EA;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(18, 52, 90, 0.09);
+}
+
+.industries10 .industry-card:hover i {
+  color: #174A7A;
+  transform: scale(1.12);
+}
+
+.industries10 .industry-card:hover h4 {
+  color: #174A7A !important;
+}
+
+/* CTA BUTTON */
+
+.industries10 .industries-heading .theme-btn16 {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.industries10 .industries-heading .theme-btn16:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(18, 52, 90, .15);
+}
+
+/* TABLET */
+
+@media (max-width: 1199px) {
+  .industries10 .industries-grid {
+    gap: 14px;
+  }
+
+  .industries10 .industry-card {
+    min-height: 135px;
+    padding: 20px 12px;
+  }
+
+  .industries10 .industry-card h4 {
+    font-size: 13px;
+  }
+
+  .industries10 .industries-heading h2 {
+    font-size: 34px;
+  }
+}
+
+/* SMALL TABLETS */
+
+@media (max-width: 991px) {
+  .industries10 .industries-heading {
+    padding-right: 0;
+    margin-bottom: 35px;
+    text-align: center;
+  }
+
+  .industries10 .industries-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+  .industries10 .industries-heading h2 {
+    font-size: 30px;
+  }
+
+  .industries10 .industries-heading p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .industries10 .industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .industries10 .industry-card {
+    min-height: 125px;
+    padding: 17px 10px;
+    gap: 11px;
+  }
+
+  .industries10 .industry-card i {
+    font-size: 25px;
+  }
+
+  .industries10 .industry-card h4 {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+}
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .industries10 .industries-grid {
+    gap: 9px;
+  }
+
+  .industries10 .industry-card {
+    min-height: 115px;
+    padding: 14px 8px;
+  }
+
+  .industries10 .industry-card h4 {
+    font-size: 11px;
+  }
+}
+
+
+/* ==========================================
+   COMPACT TRUSTED LOGO STRIP
+========================================== */
+
+.rp-trusted-strip {
+  background: #FFFFFF;
+  padding: 48px 0;
+  border-top: 1px solid #EAF0F6;
+  border-bottom: 1px solid #EAF0F6;
+}
+
+.rp-trusted-intro {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.rp-trusted-intro span {
+  display: block;
+  color: #2467A5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 8px;
+}
+
+.rp-trusted-intro h3 {
+  color: #12345A;
+  font-size: 23px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.rp-trusted-logos {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: center;
+  gap: 16px;
+}
+
+.rp-trusted-logo {
+  height: 88px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: 1px solid #E8EEF5;
+  border-radius: 10px;
+  transition: border-color .25s ease,
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.rp-trusted-logo img {
+  max-width: 100%;
+  width: 145px;
+  height: 55px;
+  object-fit: contain;
+  display: block;
+}
+
+.rp-trusted-logo:hover {
+  transform: translateY(-3px);
+  border-color: #C8DDF0;
+  box-shadow: 0 7px 18px rgba(18, 52, 90, .07);
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .rp-trusted-logos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+  .rp-trusted-strip {
+    padding: 35px 0;
+  }
+
+  .rp-trusted-intro h3 {
+    font-size: 20px;
+  }
+
+  .rp-trusted-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .rp-trusted-logo {
+    height: 78px;
+    padding: 12px;
+  }
+
+  .rp-trusted-logo img {
+    height: 48px;
+  }
+}
+
+.footer-credit {
+  margin-left: 12px;
+}
+
+.footer-credit a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-credit a:hover {
+  color: #2878d0;
+}
+
+@media (max-width: 767px) {
+  .footer-credit {
+    display: block;
+    margin: 6px 0 0;
+  }
+}
