@@ -1,122 +1,125 @@
 
-/* =========================================
-   RECRUITMENT PROS - OUR APPROACH PAGE
-========================================= */
+/* =========================================================
+   RECRUITMENT PROS — OUR APPROACH
+   Modern Recruitment Process Design
+========================================================= */
 
 :root {
-    --blue: #2467A5;
-    --blue-dark: #174A7A;
-    --navy: #12345A;
-    --blue-light: #EAF3FB;
-    --text: #20364D;
-    --muted: #62758A;
-    --white: #ffffff;
-    --border: #E1EAF4;
-    --shadow: 0 12px 35px rgba(18, 52, 90, 0.09);
+    --approach-blue: #2467A5;
+    --approach-dark: #12345A;
+    --approach-navy: #102C49;
+    --approach-soft: #EAF3FB;
+    --approach-bg: #F5F9FD;
+    --approach-ink: #20364D;
+    --approach-muted: #62758A;
+    --approach-border: #E1EAF4;
+    --approach-shadow: 0 15px 40px rgba(23,74,122,.09);
 }
 
-* {
-    margin: 0;
-    padding: 0;
+/* ---------- GLOBAL ---------- */
+
+.approach-hero,
+.approach-intro,
+.process-section,
+.principles-section,
+.commitment-section,
+.approach-cta,
+.approach-footer {
+    position: relative;
+}
+
+.approach-hero *,
+.approach-intro *,
+.process-section *,
+.principles-section *,
+.commitment-section *,
+.approach-cta *,
+.approach-footer * {
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    color: var(--text);
-    background: var(--white);
-    line-height: 1.7;
-    overflow-x: hidden;
-}
-
-a {
-    text-decoration: none;
-}
-
-section {
-    position: relative;
-}
-
-.section-padding {
-    padding: 100px 7%;
-}
-
-.section-tag {
-    display: inline-block;
-    color: var(--blue);
-    background: var(--blue-light);
-    padding: 7px 17px;
-    border-radius: 30px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    margin-bottom: 18px;
-}
-
-/* =========================================
-   HEADER
-   Header styling is shared from about.css.
-   ========================================= */
-
-
-/* =========================================
+/* =========================================================
    HERO SECTION
-========================================= */
+========================================================= */
 
 .approach-hero {
-    min-height: 590px;
-    padding: 110px 8%;
+    min-height: 720px;
+    margin-top: 0;
+    padding: 170px 8% 105px;
+
     display: flex;
     align-items: center;
-    background:
-        linear-gradient(115deg, rgba(18, 52, 90, 0.97), rgba(36, 103, 165, 0.88)),
-        url("../images/approach-banner.jpg") center/cover no-repeat;
     overflow: hidden;
+    isolation: isolate;
+
+    color: #fff;
+
+    background:
+        radial-gradient(circle at 85% 20%, rgba(111,177,235,.28), transparent 28%),
+        linear-gradient(120deg, #102C49 0%, #174A7A 55%, #2467A5 100%);
+}
+
+.approach-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    right: 0;
+    width: 48%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent, rgba(255,255,255,.045));
+    clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .hero-content {
-    max-width: 760px;
     position: relative;
-    z-index: 2;
+    z-index: 3;
+    max-width: 850px;
+    animation: approachFadeUp .8s ease both;
 }
 
-.hero-tag {
+.approach-hero .hero-tag {
     display: inline-block;
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    padding: 8px 19px;
+    margin-bottom: 24px;
+    padding: 9px 18px;
+
+    border: 1px solid rgba(255,255,255,.3);
     border-radius: 30px;
+    background: rgba(255,255,255,.10);
+
+    color: #C5E2FC;
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 24px;
-}
-
-.hero-content h1 {
-    color: #ffffff;
-    font-size: clamp(38px, 5vw, 62px);
-    line-height: 1.2;
     font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.approach-hero h1 {
+    max-width: 800px;
     margin-bottom: 24px;
+
+    color: #fff;
+    font-size: clamp(42px, 5.4vw, 66px);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -1.5px;
 }
 
-.hero-content h1 span {
-    color: #A9D4FF;
+.approach-hero h1 span {
+    color: #9CCBFA;
 }
 
-.hero-content p {
-    color: rgba(255, 255, 255, 0.86);
-    font-size: 17px;
-    max-width: 680px;
+.approach-hero .hero-content > p {
+    max-width: 690px;
     margin-bottom: 32px;
+
+    color: #DCEBFA;
+    font-size: 16px;
+    line-height: 1.95;
 }
 
 .hero-buttons {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
     gap: 15px;
 }
@@ -126,177 +129,219 @@ section {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 14px 27px;
-    border-radius: 7px;
-    font-weight: 700;
+
+    min-height: 52px;
+    padding: 14px 25px;
+    border-radius: 8px;
+
     font-size: 14px;
-    transition: 0.3s ease;
-}
-
-.primary-btn {
-    background: var(--blue);
-    color: var(--white);
-    border: 1px solid var(--blue);
-}
-
-.primary-btn:hover {
-    background: var(--navy);
-    border-color: var(--navy);
-    color: var(--white);
-    transform: translateY(-3px);
+    font-weight: 750;
+    transition: all .3s ease;
 }
 
 .approach-hero .primary-btn {
-    background: #ffffff;
-    border-color: #ffffff;
-    color: var(--navy);
+    background: #fff;
+    color: var(--approach-dark);
+    border: 1px solid #fff;
 }
 
 .approach-hero .primary-btn:hover {
-    background: #A9D4FF;
-    border-color: #A9D4FF;
-    color: var(--navy);
+    background: #9CCBFA;
+    border-color: #9CCBFA;
+    transform: translateY(-4px);
 }
 
-.secondary-btn {
-    background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.7);
-    color: #ffffff;
+.approach-hero .secondary-btn {
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.55);
+    background: rgba(255,255,255,.06);
 }
 
-.secondary-btn:hover {
-    background: #ffffff;
-    color: var(--navy);
-    transform: translateY(-3px);
+.approach-hero .secondary-btn:hover {
+    background: rgba(255,255,255,.17);
+    transform: translateY(-4px);
 }
 
 .hero-shape {
     position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255,255,255,.15);
     border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.12);
     pointer-events: none;
 }
 
 .shape-one {
     width: 430px;
     height: 430px;
-    right: -100px;
-    top: -90px;
+    right: -110px;
+    top: 60px;
+    box-shadow: 0 0 0 45px rgba(255,255,255,.025);
+    animation: approachFloat 8s ease-in-out infinite;
 }
 
 .shape-two {
-    width: 280px;
-    height: 280px;
-    right: 110px;
-    bottom: -160px;
+    width: 220px;
+    height: 220px;
+    right: 23%;
+    bottom: -150px;
+    box-shadow: 0 0 0 35px rgba(255,255,255,.025);
 }
 
-
-/* =========================================
-   INTRODUCTION SECTION
-========================================= */
+/* =========================================================
+   INTRODUCTION
+========================================================= */
 
 .approach-intro {
-    background: #ffffff;
+    padding: 95px 8%;
+    background: #fff;
 }
 
 .intro-container {
     max-width: 1200px;
     margin: auto;
+
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 90px;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 75px;
     align-items: center;
 }
 
-.intro-left h2 {
-    font-size: clamp(30px, 3.5vw, 43px);
-    line-height: 1.25;
-    color: var(--navy);
+.intro-left {
+    position: relative;
+    padding-left: 25px;
+}
+
+.intro-left::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 4px;
+    border-radius: 5px;
+    background: var(--approach-blue);
+}
+
+.approach-intro .section-tag,
+.process-section .section-tag,
+.principles-section .section-tag,
+.commitment-section .section-tag {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 8px 15px;
+    border-radius: 30px;
+
+    background: var(--approach-soft);
+    color: var(--approach-blue);
+
+    font-size: 11px;
     font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.intro-left h2 {
+    color: var(--approach-dark);
+    font-size: clamp(30px, 3.5vw, 43px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.intro-right {
+    padding: 30px 34px;
+    border: 1px solid var(--approach-border);
+    border-radius: 16px;
+    background: var(--approach-bg);
 }
 
 .intro-right p {
-    color: var(--muted);
-    font-size: 16px;
-    margin-bottom: 18px;
+    margin-bottom: 17px;
+    color: var(--approach-muted);
+    font-size: 15px;
+    line-height: 1.95;
 }
 
 .intro-right p:last-child {
     margin-bottom: 0;
 }
 
+/* =========================================================
+   COMMON SECTION HEADING
+========================================================= */
 
-/* =========================================
-   SECTION HEADING
-========================================= */
-
-.section-heading {
-    max-width: 750px;
+.process-section .section-heading,
+.principles-section .section-heading {
+    max-width: 760px;
     margin: 0 auto 55px;
     text-align: center;
 }
 
-.section-heading h2,
+.process-section .section-heading h2,
 .principles-heading h2 {
-    font-size: clamp(30px, 3.5vw, 43px);
-    color: var(--navy);
-    line-height: 1.25;
+    margin-bottom: 15px;
+    color: var(--approach-dark);
+    font-size: clamp(30px, 4vw, 42px);
     font-weight: 800;
-    margin-bottom: 18px;
+    line-height: 1.25;
 }
 
-.section-heading p,
-.principles-heading p {
-    color: var(--muted);
-    font-size: 16px;
+.process-section .section-heading p,
+.principles-heading > p {
+    color: var(--approach-muted);
+    font-size: 15px;
+    line-height: 1.85;
 }
 
-
-/* =========================================
-   OUR RECRUITMENT PROCESS
-========================================= */
+/* =========================================================
+   RECRUITMENT PROCESS
+========================================================= */
 
 .process-section {
-    background: #F5F9FD;
+    padding: 100px 7%;
+    overflow: hidden;
+    background: var(--approach-bg);
 }
 
 .process-grid {
     max-width: 1200px;
     margin: auto;
+
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
 .process-card {
-    background: #ffffff;
-    padding: 35px 30px;
-    border: 1px solid var(--border);
-    border-radius: 14px;
     position: relative;
+    min-height: 280px;
     overflow: hidden;
-    transition: 0.35s ease;
+
+    padding: 34px 28px;
+    border: 1px solid var(--approach-border);
+    border-radius: 17px;
+    background: #fff;
+
+    box-shadow: 0 7px 24px rgba(18,52,90,.04);
+    transition: all .35s ease;
 }
 
-.process-card::before {
+.process-card::after {
     content: "";
     position: absolute;
     left: 0;
     bottom: 0;
     width: 0;
     height: 4px;
-    background: var(--blue);
-    transition: 0.35s ease;
+    background: var(--approach-blue);
+    transition: width .35s ease;
 }
 
 .process-card:hover {
-    transform: translateY(-9px);
-    box-shadow: var(--shadow);
-    border-color: #B8D5F0;
+    transform: translateY(-8px);
+    border-color: #B8D5EF;
+    box-shadow: var(--approach-shadow);
 }
 
-.process-card:hover::before {
+.process-card:hover::after {
     width: 100%;
 }
 
@@ -304,406 +349,536 @@ section {
     position: absolute;
     top: 20px;
     right: 23px;
-    color: #E7F0F9;
-    font-size: 43px;
-    font-weight: 800;
+
+    color: #E4EDF6;
+    font-size: 35px;
+    font-weight: 900;
+    line-height: 1;
 }
 
 .process-icon {
-    width: 58px;
-    height: 58px;
-    border-radius: 12px;
+    width: 57px;
+    height: 57px;
+    margin-bottom: 24px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--blue-light);
-    color: var(--blue);
+
+    border-radius: 15px;
+    background: var(--approach-soft);
+    color: var(--approach-blue);
+
     font-size: 29px;
-    margin-bottom: 23px;
-    transition: 0.3s ease;
+    font-weight: 700;
+
+    transition: all .35s ease;
 }
 
 .process-card:hover .process-icon {
-    background: var(--blue);
-    color: #ffffff;
+    background: var(--approach-blue);
+    color: #fff;
+    transform: rotate(-5deg) scale(1.05);
 }
 
 .process-card h3 {
-    color: var(--navy);
-    font-size: 20px;
-    font-weight: 750;
-    margin-bottom: 13px;
+    margin-bottom: 12px;
+    color: var(--approach-dark);
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
 }
 
 .process-card p {
-    color: var(--muted);
+    color: var(--approach-muted);
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.85;
 }
 
-
-/* =========================================
-   PRINCIPLES SECTION
-========================================= */
+/* =========================================================
+   KEY PRINCIPLES
+========================================================= */
 
 .principles-section {
-    background: #ffffff;
+    padding: 100px 7%;
+    background: #fff;
 }
 
 .principles-container {
     max-width: 1200px;
     margin: auto;
+
     display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: 80px;
-    align-items: center;
+    grid-template-columns: .85fr 1.15fr;
+    align-items: start;
+    gap: 75px;
+}
+
+.principles-heading {
+    position: sticky;
+    top: 145px;
 }
 
 .principles-heading h2 {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
-.principles-heading p {
-    line-height: 1.8;
+.principles-heading > p {
+    max-width: 430px;
 }
 
 .principles-list {
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 18px;
 }
 
 .principle-item {
     display: flex;
     align-items: flex-start;
     gap: 22px;
-    padding: 23px;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    transition: 0.3s ease;
+
+    padding: 25px;
+    border: 1px solid var(--approach-border);
+    border-radius: 14px;
+    background: var(--approach-bg);
+
+    transition: all .3s ease;
 }
 
 .principle-item:hover {
-    background: #F5F9FD;
-    border-color: #B8D5F0;
-    transform: translateX(6px);
+    transform: translateX(7px);
+    border-color: #B8D5EF;
+    background: #fff;
+    box-shadow: var(--approach-shadow);
 }
 
 .principle-icon {
-    min-width: 52px;
-    height: 52px;
-    border-radius: 50%;
+    flex: 0 0 49px;
+    width: 49px;
+    height: 49px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--blue-light);
-    color: var(--blue);
-    font-size: 16px;
+
+    border-radius: 12px;
+    background: var(--approach-blue);
+    color: #fff;
+
+    font-size: 14px;
     font-weight: 800;
 }
 
 .principle-item h3 {
-    color: var(--navy);
-    font-size: 19px;
-    font-weight: 750;
-    margin-bottom: 7px;
+    margin-bottom: 8px;
+    color: var(--approach-dark);
+    font-size: 17px;
+    font-weight: 800;
 }
 
 .principle-item p {
-    color: var(--muted);
+    color: var(--approach-muted);
     font-size: 14px;
-    line-height: 1.7;
+    line-height: 1.85;
 }
 
-
-/* =========================================
-   COMMITMENT SECTION
-========================================= */
+/* =========================================================
+   COMMITMENT
+========================================================= */
 
 .commitment-section {
-    background: linear-gradient(120deg, #EAF3FB, #F7FAFD);
-    text-align: center;
+    padding: 100px 8%;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(circle at 90% 15%, rgba(111,177,235,.20), transparent 25%),
+        linear-gradient(120deg, #EAF3FB, #F5F9FD);
+}
+
+.commitment-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -130px;
+    bottom: -260px;
+
+    width: 480px;
+    height: 480px;
+
+    border: 1px solid rgba(36,103,165,.13);
+    border-radius: 50%;
+    box-shadow: 0 0 0 45px rgba(36,103,165,.025);
 }
 
 .commitment-content {
-    max-width: 850px;
+    max-width: 900px;
     margin: auto;
-}
-
-.commitment-content h2 {
-    color: var(--navy);
-    font-size: clamp(30px, 4vw, 45px);
-    font-weight: 800;
-    line-height: 1.25;
-    margin-bottom: 22px;
-}
-
-.commitment-content p {
-    color: var(--muted);
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 30px;
-}
-
-.commitment-content .primary-btn {
-    display: inline-flex;
-}
-
-
-/* =========================================
-   CALL TO ACTION
-========================================= */
-
-.approach-cta {
-    padding: 95px 7%;
-    background:
-        linear-gradient(110deg, rgba(18, 52, 90, 0.97), rgba(36, 103, 165, 0.92));
     text-align: center;
 }
 
+.commitment-content h2 {
+    margin-bottom: 20px;
+    color: var(--approach-dark);
+    font-size: clamp(32px, 4.2vw, 46px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.commitment-content > p {
+    max-width: 740px;
+    margin: 0 auto 30px;
+
+    color: var(--approach-muted);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+.commitment-content .primary-btn {
+    background: var(--approach-blue);
+    border: 1px solid var(--approach-blue);
+    color: #fff;
+}
+
+.commitment-content .primary-btn:hover {
+    background: var(--approach-dark);
+    border-color: var(--approach-dark);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(18,52,90,.16);
+}
+
+/* =========================================================
+   CALL TO ACTION
+========================================================= */
+
+.approach-cta {
+    padding: 90px 7%;
+    overflow: hidden;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 85% 15%, rgba(156,203,250,.18), transparent 25%),
+        linear-gradient(120deg, #102C49, #174A7A 55%, #2467A5);
+}
+
 .cta-content {
+    position: relative;
+    z-index: 2;
     max-width: 800px;
     margin: auto;
 }
 
 .cta-content > span {
-    color: #A9D4FF;
-    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 9px 17px;
+
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 30px;
+    background: rgba(255,255,255,.1);
+
+    color: #BBDCF9;
+    font-size: 11px;
     font-weight: 800;
-    letter-spacing: 2px;
+    letter-spacing: 1.6px;
 }
 
 .cta-content h2 {
-    color: #ffffff;
-    font-size: clamp(30px, 4vw, 44px);
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: clamp(32px, 4.2vw, 46px);
     font-weight: 800;
     line-height: 1.25;
-    margin: 20px 0;
 }
 
 .cta-content p {
-    color: rgba(255, 255, 255, 0.83);
-    font-size: 16px;
-    margin-bottom: 30px;
-}
+    max-width: 660px;
+    margin: 0 auto 30px;
 
-.cta-button {
-    display: inline-flex;
-    padding: 15px 30px;
-    background: #ffffff;
-    color: var(--navy);
-    border-radius: 7px;
-    font-size: 14px;
-    font-weight: 750;
-    transition: 0.3s ease;
-}
-
-.cta-button:hover {
-    background: #A9D4FF;
-    color: var(--navy);
-    transform: translateY(-4px);
-}
-
-
-/* =========================================
-   FOOTER
-========================================= */
-
-.approach-footer {
-    background: #0D2745;
-    color: #ffffff;
-    padding: 70px 7% 0;
-}
-
-.footer-container {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1.3fr 0.8fr 1fr;
-    gap: 65px;
-    padding-bottom: 50px;
-}
-
-.footer-about img {
-    max-width: 190px;
-    width: 100%;
-    margin-bottom: 20px;
-}
-
-.footer-about p {
-    color: #B8C8D9;
-    font-size: 14px;
-    max-width: 340px;
+    color: #DCEBFA;
+    font-size: 15px;
     line-height: 1.9;
 }
 
-.footer-links h3,
-.footer-contact h3 {
-    color: #ffffff;
-    font-size: 19px;
+.approach-cta .cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px 29px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    background: #fff;
+
+    color: var(--approach-dark);
+    font-size: 14px;
+    font-weight: 800;
+
+    transition: all .3s ease;
+}
+
+.approach-cta .cta-button:hover {
+    background: #9CCBFA;
+    border-color: #9CCBFA;
+    transform: translateY(-4px);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.approach-footer {
+    padding: 65px 7% 22px;
+    background: #102C49;
+    color: #fff;
+}
+
+.approach-footer .footer-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.3fr .8fr 1fr;
+    gap: 60px;
+}
+
+.approach-footer .footer-about img {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 20px;
+
+    padding: 6px;
+    border-radius: 10px;
+    background: #fff;
+    object-fit: contain;
+}
+
+.approach-footer .footer-about p {
+    max-width: 350px;
+    color: #C4D5E6;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.approach-footer h3 {
     margin-bottom: 22px;
-    font-weight: 750;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
 }
 
-.footer-links {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.footer-links a {
-    color: #B8C8D9;
-    font-size: 14px;
-    margin-bottom: 11px;
-    transition: 0.3s ease;
-}
-
-.footer-links a:hover {
-    color: #A9D4FF;
-    padding-left: 5px;
-}
-
-.footer-contact p {
-    color: #B8C8D9;
-    font-size: 14px;
+.approach-footer .footer-links a {
+    display: block;
+    width: fit-content;
     margin-bottom: 13px;
+
+    color: #C4D5E6;
+    font-size: 14px;
+    transition: all .3s ease;
+}
+
+.approach-footer .footer-links a:hover {
+    color: #9CCBFA;
+    transform: translateX(5px);
+}
+
+.approach-footer .footer-contact p {
+    margin-bottom: 13px;
+    color: #C4D5E6;
+    font-size: 14px;
     overflow-wrap: anywhere;
 }
 
-.footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    padding: 22px 0;
+.approach-footer .footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255,255,255,.15);
     text-align: center;
 }
 
-.footer-bottom p {
-    color: #AFC1D4;
+.approach-footer .footer-bottom p {
+    color: #B9CADD;
     font-size: 13px;
-    margin: 0;
 }
 
+/* =========================================================
+   ANIMATIONS
+========================================================= */
 
-/* =========================================
-   RESPONSIVE DESIGN - TABLETS
-========================================= */
-
-@media (max-width: 991px) {
-
-    .section-padding {
-        padding: 75px 6%;
+@keyframes approachFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
     }
 
-    .approach-hero {
-        min-height: 520px;
-        padding: 90px 7%;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes approachFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-22px);
+    }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .intro-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .process-grid {
-        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
     }
 
     .principles-container {
-        grid-template-columns: 1fr;
         gap: 40px;
     }
 
-    .footer-container {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 40px;
+    .approach-footer .footer-container {
+        gap: 30px;
     }
-
 }
 
+/* =========================================================
+   MOBILE
+========================================================= */
 
-/* =========================================
-   RESPONSIVE DESIGN - MOBILE
-========================================= */
+@media (max-width: 850px) {
+
+    .approach-hero {
+        min-height: 540px;
+        padding: 90px 7%;
+    }
+
+    .intro-container,
+    .principles-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .principles-heading {
+        position: static;
+    }
+
+    .approach-intro,
+    .process-section,
+    .principles-section,
+    .commitment-section {
+        padding: 75px 6%;
+    }
+
+    .approach-footer .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
 
 @media (max-width: 600px) {
 
-    .section-padding {
-        padding: 60px 6%;
-    }
-
+   @media (max-width: 850px) {
     .approach-hero {
-        min-height: auto;
-        padding: 85px 6%;
+        min-height: 600px;
+        padding: 150px 7% 80px;
+    }
+}
+
+@media (max-width: 600px) {
+    .approach-hero {
+        min-height: 560px;
+        padding: 140px 6% 70px;
+    }
+}
+
+    .approach-hero h1 {
+        font-size: 37px;
+        letter-spacing: -.8px;
     }
 
-    .hero-content h1 {
-        font-size: 36px;
-    }
-
-    .hero-content p {
-        font-size: 15px;
+    .approach-hero .hero-content > p {
+        font-size: 14px;
     }
 
     .hero-buttons {
-        flex-direction: column;
         align-items: stretch;
+        flex-direction: column;
     }
 
     .hero-buttons a {
-        text-align: center;
-    }
-
-    .shape-one {
-        width: 250px;
-        height: 250px;
-        right: -140px;
-    }
-
-    .shape-two {
-        width: 180px;
-        height: 180px;
-        right: -50px;
+        width: 100%;
     }
 
     .intro-left h2,
-    .section-heading h2,
-    .principles-heading h2,
-    .commitment-content h2 {
+    .process-section .section-heading h2,
+    .principles-heading h2 {
         font-size: 30px;
+    }
+
+    .intro-right {
+        padding: 24px;
     }
 
     .process-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
     }
 
     .process-card {
+        min-height: auto;
         padding: 30px 25px;
     }
 
     .principle-item {
-        padding: 18px;
+        padding: 21px;
         gap: 15px;
     }
 
-    .principle-item h3 {
-        font-size: 17px;
+    .commitment-content h2,
+    .cta-content h2 {
+        font-size: 32px;
     }
 
     .approach-cta {
         padding: 70px 6%;
     }
 
-    .cta-content h2 {
-        font-size: 30px;
-    }
-
-    .footer-container {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
     .approach-footer {
-        padding: 55px 6% 0;
+        padding: 55px 6% 20px;
     }
 
+    .approach-footer .footer-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
 }
